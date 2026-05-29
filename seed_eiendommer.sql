@@ -1,0 +1,15 @@
+insert into properties (name) values
+  ('Bakkegata 1'),
+  ('Kramergården'),
+  ('Sivert Nilsens gate 13'),
+  ('Storgata 3 - leiligheter'),
+  ('Storgata 2 - næring'),
+  ('Avisgata 11'),
+  ('Holmen'),
+  ('Jakhallen'),
+  ('Lofoten Brygge - Næring'),
+  ('Sentrumsgården'),
+  ('Størmerbrygga'),
+  ('Bygården'),
+  ('Tuben'),
+  ('Bykiosken');
